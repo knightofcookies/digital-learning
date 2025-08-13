@@ -1,0 +1,4 @@
+- Fix dark mode issues
+- Add third-party video player support
+- Add password-reset
+- Verify payment-integrations and paywalls
